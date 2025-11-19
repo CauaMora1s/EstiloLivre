@@ -1,0 +1,10 @@
+.card, input, textarea {
+  border-radius: 12px;
+}
+
+nav a {
+  font-weight: 500;
+}
+nav a:hover {
+  color: #b2ffcb !important;
+}/*# sourceMappingURL=custom.css.map */

@@ -1,0 +1,79 @@
+@import "custom.sass";
+
+// Variáveis principais
+$green-primary: #1c5e3b;
+$green-light: #e8f5e9;
+$green-dark: #113b25;
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fafafa;
+}
+
+// Header
+.bg-dark-green {
+    background-color: $green-dark !important;
+}
+
+.logo {
+    width: 48px;
+}
+
+// Botões
+.btn-green {
+    background-color: $green-primary;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+
+    &:hover {
+        background-color: darken($green-primary, 10%);
+    }
+}
+
+// Hero
+.hero {
+    height: 85vh;
+    background: url("../img/hero.jpg") center/cover no-repeat;
+}
+
+// Seções
+.section-title {
+    color: $green-primary;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.bg-light-green {
+    background-color: $green-light;
+}
+
+.max-width {
+    max-width: 600px;
+}
+
+// Serviços
+.service-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.12);
+
+    .card-body {
+        background-color: #fff;
+    }
+
+    .card-title {
+        color: $green-primary;
+        font-weight: 600;
+    }
+}
+
+// Depoimentos
+.testimonial {
+    font-size: 1.3rem;
+    font-style: italic;
+    color: #333;
+    max-width: 600px;
+    margin: auto;
+}

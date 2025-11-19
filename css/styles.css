@@ -1,0 +1,74 @@
+.card, input, textarea {
+  border-radius: 12px;
+}
+
+nav a {
+  font-weight: 500;
+}
+nav a:hover {
+  color: #b2ffcb !important;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fafafa;
+}
+
+.bg-dark-green {
+  background-color: #113b25 !important;
+}
+
+.logo {
+  width: 48px;
+}
+
+.btn-green {
+  background-color: #1c5e3b;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+}
+.btn-green:hover {
+  background-color: rgb(16.2950819672, 54.7049180328, 34.3360655738);
+}
+
+.hero {
+  height: 85vh;
+  background: url("../img/hero.jpg") center/cover no-repeat;
+}
+
+.section-title {
+  color: #1c5e3b;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.bg-light-green {
+  background-color: #e8f5e9;
+}
+
+.max-width {
+  max-width: 600px;
+}
+
+.service-card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.12);
+}
+.service-card .card-body {
+  background-color: #fff;
+}
+.service-card .card-title {
+  color: #1c5e3b;
+  font-weight: 600;
+}
+
+.testimonial {
+  font-size: 1.3rem;
+  font-style: italic;
+  color: #333;
+  max-width: 600px;
+  margin: auto;
+}/*# sourceMappingURL=styles.css.map */
